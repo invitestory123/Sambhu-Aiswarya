@@ -69,7 +69,7 @@ function addReceptionToCalendar() {
 }
 
 const weddingRows = [
-  { icon: Sparkles, label: "The Ceremony", value: wedding.muhurthamLabel },
+  { icon: Sparkles, label: "The Ceremony", value: "Wedding" },
   { icon: Calendar, label: "Date", value: `${wedding.dateLabel} · ${wedding.malayalamDate}` },
   { icon: Clock, label: "Muhoortham", value: wedding.timeLabel },
   { icon: MapPin, label: "Venue", value: wedding.venue.name },

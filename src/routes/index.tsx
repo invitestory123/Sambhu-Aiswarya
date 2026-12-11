@@ -14,6 +14,7 @@ import { wedding } from "@/components/wedding/data";
 const title = "Sambhu & Aiswarya · 18 April 2027, Pathanamthitta";
 const description =
   "Together with their families, Sambhu Prasad A R and Aiswarya O M invite you to their wedding on 18 April 2027 at M Convention Centre, Pathanamthitta, and reception on 19 April 2027 at MT Hall, Pazhakutty.";
+const ogImage = "./images/og-image.jpg";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -22,8 +23,15 @@ export const Route = createFileRoute("/")({
       { name: "description", content: description },
       { property: "og:title", content: title },
       { property: "og:description", content: description },
+      { property: "og:image", content: ogImage },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: "Sambhu & Aiswarya Wedding Invitation" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:title", content: title },
+      { name: "twitter:description", content: description },
+      { name: "twitter:image", content: ogImage },
     ],
   }),
   component: Invitation,

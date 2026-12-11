@@ -21,8 +21,8 @@ function Person({ person, role, flip }: { person: PersonDetails; role: string; f
               alt={person.fullName}
               loading="lazy"
               width={768}
-              height={896}
-              className={`h-full w-full object-cover object-top ${flip ? "scale-x-[-1]" : ""}`}
+              height={768}
+              className={`h-full w-full object-cover object-center ${flip ? "scale-x-[-1]" : ""}`}
             />
           </div>
           <span className="text-gold mt-5 text-[0.6rem] tracking-[0.45em] uppercase">{role}</span>
@@ -75,7 +75,7 @@ export function Couple() {
             <span className="font-script text-gold animate-float-soft text-5xl">&amp;</span>
           </div>
           <Parallax speed={-26}>
-            <Person person={wedding.bride} role="The Bride" flip />
+            <Person person={wedding.bride} role="The Bride" />
           </Parallax>
         </div>
       </div>

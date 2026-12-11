@@ -10,14 +10,14 @@ export const wedding = {
   groom: {
     name: "Sambhu",
     fullName: "Sambhu Prasad A R",
-    line: "Son of Mr. Anilkumar & Mrs. Rajaniani",
-    image: "https://media.invitestory.in/kerala-sands/images/groom.png",
+    line: "Son of Mr. Anilkumar & Mrs. Rajani Anil",
+    image: "./images/groom-styled.png",
   } satisfies PersonDetails,
   bride: {
     name: "Aiswarya",
     fullName: "Aiswarya O M",
     line: "Daughter of Mr. Omanakuttan M R & Mrs. Pankajam K V",
-    image: "https://media.invitestory.in/kerala-sands/images/bride.png",
+    image: "./images/bride-styled.png",
   } satisfies PersonDetails,
   // Sunday, 18 April 2027, 12:05 PM IST (Medam 4, 1202 ME)
   dateISO: "2027-04-18T12:05:00+05:30",
@@ -28,7 +28,7 @@ export const wedding = {
   malayalamDate: "Kollavarsham 1202 · Medam 4",
   dateLabel: "Sunday, 18 April 2027",
   timeLabel: "12:05 PM – 12:35 PM",
-  muhurthamLabel: "Muhurtham · 12:05 PM – 12:35 PM",
+  muhurthamLabel: "Wedding",
   cityLabel: "Pathanamthitta, Kerala",
   venue: {
     name: "M Convention Centre",

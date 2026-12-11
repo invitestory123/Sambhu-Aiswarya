@@ -77,28 +77,33 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Sambhu & Aiswarya · Wedding Invitation" },
+      { title: "Sambhu & Aiswarya · 18 April 2027, Pathanamthitta" },
       {
         name: "description",
         content:
-          "Together with their families, Sambhu Prasad A R and Aiswarya O M invite you to their wedding on 18 April 2027 at M Convention Centre, Pathanamthitta.",
+          "Together with their families, Sambhu Prasad A R and Aiswarya O M invite you to their wedding on 18 April 2027 at M Convention Centre, Pathanamthitta, followed by the reception on 19 April 2027 at MT Hall, Pazhakutty.",
       },
       { name: "author", content: "InviteStory" },
-      { property: "og:title", content: "Sambhu & Aiswarya · Wedding Invitation" },
+      { property: "og:title", content: "Sambhu & Aiswarya · 18 April 2027, Pathanamthitta" },
       {
         property: "og:description",
         content:
-          "Together with their families, Sambhu Prasad A R and Aiswarya O M invite you to their wedding on 18 April 2027 at M Convention Centre, Pathanamthitta.",
+          "Together with their families, Sambhu Prasad A R and Aiswarya O M invite you to their wedding on 18 April 2027 at M Convention Centre, Pathanamthitta, followed by the reception on 19 April 2027 at MT Hall, Pazhakutty.",
       },
+      { property: "og:image", content: "./images/og-image.jpg" },
+      { property: "og:image:width", content: "1200" },
+      { property: "og:image:height", content: "630" },
+      { property: "og:image:alt", content: "Sambhu & Aiswarya Wedding Invitation" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@invitestory.in" },
-      { name: "twitter:title", content: "Sambhu & Aiswarya · Wedding Invitation" },
+      { name: "twitter:title", content: "Sambhu & Aiswarya · 18 April 2027, Pathanamthitta" },
       {
         name: "twitter:description",
         content:
-          "Together with their families, Sambhu Prasad A R and Aiswarya O M invite you to their wedding on 18 April 2027 at M Convention Centre, Pathanamthitta.",
+          "Together with their families, Sambhu Prasad A R and Aiswarya O M invite you to their wedding on 18 April 2027 at M Convention Centre, Pathanamthitta, followed by the reception on 19 April 2027 at MT Hall, Pazhakutty.",
       },
+      { name: "twitter:image", content: "./images/og-image.jpg" },
     ],
     links: [
       {
