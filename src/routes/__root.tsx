@@ -90,7 +90,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Together with their families, Sambhu Prasad A R and Aiswarya O M invite you to their wedding on 18 April 2027 at M Convention Centre, Pathanamthitta, followed by the reception on 19 April 2027 at MT Hall, Pazhakutty.",
       },
-      { property: "og:image", content: "./images/og-image.jpg" },
+      { property: "og:url", content: "https://sambhu-aiswarya.inviteby.top/" },
+      { property: "og:site_name", content: "Sambhu & Aiswarya Wedding" },
+      { property: "og:image", content: "https://sambhu-aiswarya.inviteby.top/images/og-image.jpg" },
+      {
+        property: "og:image:secure_url",
+        content: "https://sambhu-aiswarya.inviteby.top/images/og-image.jpg",
+      },
+      { property: "og:image:type", content: "image/jpeg" },
       { property: "og:image:width", content: "1200" },
       { property: "og:image:height", content: "630" },
       { property: "og:image:alt", content: "Sambhu & Aiswarya Wedding Invitation" },
@@ -103,7 +110,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Together with their families, Sambhu Prasad A R and Aiswarya O M invite you to their wedding on 18 April 2027 at M Convention Centre, Pathanamthitta, followed by the reception on 19 April 2027 at MT Hall, Pazhakutty.",
       },
-      { name: "twitter:image", content: "./images/og-image.jpg" },
+      {
+        name: "twitter:image",
+        content: "https://sambhu-aiswarya.inviteby.top/images/og-image.jpg",
+      },
     ],
     links: [
       {
