@@ -49,8 +49,9 @@ export const wedding = {
     },
   },
   music: {
-    title: "",
-    // Place an audio file at public/audio/song.mp3 and set src to "./audio/song.mp3"
+    title: "Paripalaya Raghunatha",
+    youtubeId: "nieHGPcVapE",
+    // Optional local audio fallback (e.g. "./audio/song.mp3") if preferred over YouTube embed
     src: "",
   },
 };

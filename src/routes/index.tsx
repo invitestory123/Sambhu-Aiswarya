@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { AnimatePresence, motion } from "framer-motion";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useState } from "react";
 import { Hero } from "@/components/wedding/Hero";
 import { Couple } from "@/components/wedding/Couple";
 import { Countdown } from "@/components/wedding/Countdown";
@@ -10,6 +10,7 @@ import { Opener } from "@/components/wedding/Opener";
 import { ScrollProgress } from "@/components/wedding/ScrollProgress";
 import { MusicPlayer } from "@/components/wedding/MusicPlayer";
 import { wedding } from "@/components/wedding/data";
+import { useWeddingMusic } from "@/components/wedding/useWeddingMusic";
 
 const title = "Sambhu & Aiswarya · 18 April 2027, Pathanamthitta";
 const description =
@@ -44,9 +45,16 @@ export const Route = createFileRoute("/")({
 
 function Invitation() {
   const [opened, setOpened] = useState(false);
-  const [playing, setPlaying] = useState(false);
-  const audioRef = useRef<HTMLAudioElement | null>(null);
-  const hasMusic = Boolean(wedding.music.src);
+  const {
+    hasMusic,
+    audioSrc,
+    youtubeId,
+    playing,
+    audioRef,
+    ytContainerRef,
+    startMusic,
+    toggleMusic,
+  } = useWeddingMusic();
 
   useEffect(() => {
     document.body.style.overflow = opened ? "" : "hidden";
@@ -55,31 +63,19 @@ function Invitation() {
     };
   }, [opened]);
 
-  const startMusic = () => {
-    if (!hasMusic || !audioRef.current) return;
-    audioRef.current
-      .play()
-      .then(() => setPlaying(true))
-      .catch(() => setPlaying(false));
-  };
-
-  const toggleMusic = () => {
-    const audio = audioRef.current;
-    if (!audio) return;
-    if (audio.paused) {
-      audio
-        .play()
-        .then(() => setPlaying(true))
-        .catch(() => setPlaying(false));
-    } else {
-      audio.pause();
-      setPlaying(false);
-    }
-  };
-
   return (
     <>
-      {hasMusic && <audio ref={audioRef} src={wedding.music.src} loop preload="auto" playsInline />}
+      {audioSrc ? (
+        <audio ref={audioRef} src={audioSrc} loop preload="auto" playsInline />
+      ) : (
+        youtubeId && (
+          <div
+            ref={ytContainerRef}
+            aria-hidden="true"
+            className="pointer-events-none fixed bottom-0 left-0 z-0 h-[200px] w-[200px] overflow-hidden opacity-[0.005]"
+          />
+        )
+      )}
 
       <AnimatePresence>
         {!opened && <Opener key="opener" onSealTap={startMusic} onOpen={() => setOpened(true)} />}
